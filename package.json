@@ -1,0 +1,8 @@
+{
+  "name": "wallet-yelp-20261213",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "A wallet's one-line Yelp review of its owner, entered in make.fun's bounty."
+}
