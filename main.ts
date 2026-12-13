@@ -58,6 +58,9 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), line + "\n", "utf8");
 console.log(line);
+// Report the headroom as well as the counts: the line sits
+// well under the gate on purpose, because a Yelp review that
+// rambles to fill its budget stops sounding like a review.
 console.log(
   `${chars} characters, ${Buffer.byteLength(line, "utf8")} bytes, ` +
     `${199 - chars} under the gate`,
